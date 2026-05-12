@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<title>汀州路酒店式公寓 — Prototype 選版預覽</title>
+<style>
+  :root{--ink:#1d1814;--ink-soft:#5a5048;--bg:#f6f1e7;--brass:#a07e3e;--line:#d8cdb6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",sans-serif;line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:80px 32px 64px}
+  .eyebrow{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--brass);letter-spacing:.32em;font-size:13px;text-transform:uppercase;margin-bottom:24px}
+  h1{font-family:"Noto Serif TC",serif;font-weight:500;font-size:42px;line-height:1.2;margin-bottom:18px;letter-spacing:.005em}
+  .lead{color:var(--ink-soft);font-size:17px;max-width:60ch;margin-bottom:48px}
+  .versions{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:48px}
+  @media(max-width:720px){.versions{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);padding:32px;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+  .card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+  .card .v{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--brass);font-size:14px;letter-spacing:.28em;text-transform:uppercase;margin-bottom:12px}
+  .card .name{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:500;margin-bottom:6px}
+  .card .tag{font-size:13px;color:var(--ink-soft);margin-bottom:18px}
+  .card .desc{font-size:14px;color:var(--ink-soft);line-height:1.65}
+  .card .cta{margin-top:18px;font-size:13px;color:var(--brass);letter-spacing:.04em}
+  .notes{padding:24px;border-left:3px solid var(--brass);background:#fdfaf2;font-size:14px;color:var(--ink-soft);line-height:1.75}
+  .notes strong{color:var(--ink)}
+  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-soft);letter-spacing:.06em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Prototype · Internal preview</div>
+    <h1>汀州路酒店式公寓<br>選版預覽</h1>
+    <p class="lead">兩版 HTML prototype，視覺與敘事方向刻意拉到不同極端，供內部選版比較。皆為純前端展示，表單為視覺示意，不會真實送出資料。</p>
+
+    <div class="versions">
+      <a href="./v1/" class="card">
+        <div class="v">Version 01</div>
+        <div class="name">TingStates</div>
+        <div class="tag">精品旅宿 / 系統化資訊架構</div>
+        <div class="desc">貼近對標真寓的精品酒店式公寓打法。資訊密度高、CTA 明確、空間相片牆主導。適合直接觸發詢問訂房。</div>
+        <div class="cta">→ 開啟 v1</div>
+      </a>
+      <a href="./v2/" class="card">
+        <div class="v">Version 02</div>
+        <div class="name">汀州 · 河堤</div>
+        <div class="tag">編輯雜誌 / 敘事散文路線</div>
+        <div class="desc">把物件當作雜誌主題操作。長文導向、河堤公館生活感、編輯感版面。適合品牌敘事與內容行銷導流。</div>
+        <div class="cta">→ 開啟 v2</div>
+      </a>
+    </div>
+
+    <div class="notes">
+      <strong>給內部選版者：</strong> 完整選版討論文件、CEO 選版 3 問題、後續開發步驟，請見內部 vault 中的 <code>dept-digital/projects/汀州路酒店式公寓-prototype/README.md</code>。此站僅供視覺比較使用，不對外宣傳。
+    </div>
+
+    <footer>屋瓦資產管理 · Internal preview · 不對外索引</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<title>TingStates 汀州路｜公館設計型酒店式公寓 — 屋瓦</title>
+<style>
+  :root{
+    --paper:#f5f1ea;
+    --paper-2:#ece5d8;
+    --ink:#1c1a17;
+    --ink-soft:#4d4842;
+    --rule:#cfc6b3;
+    --accent:#6b4a2c;
+    --brass:#a07a3a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","Songti TC","Source Han Serif TC",serif;line-height:1.8;font-size:16.5px}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+  /* NAV */
+  .nav{position:sticky;top:0;background:rgba(245,241,234,.96);backdrop-filter:blur(6px);z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 40px;border-bottom:1px solid var(--rule)}
+  .brand{font-family:"Cormorant Garamond","Noto Serif TC",serif;font-weight:600;font-size:20px;letter-spacing:.14em}
+  .brand small{display:block;font-size:10.5px;letter-spacing:.32em;color:var(--ink-soft);margin-top:2px;font-family:"Cormorant Garamond",serif;font-style:italic}
+  .nav ul{list-style:none;display:flex;gap:30px;font-size:13px;letter-spacing:.16em}
+  .nav ul a{color:var(--ink-soft)}
+  .nav ul a:hover{color:var(--accent)}
+  .nav .cta-mini{border:1px solid var(--ink);padding:9px 22px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .nav .cta-mini:hover{background:var(--ink);color:var(--paper)}
+  /* HERO */
+  .hero{padding:80px 40px 60px;border-bottom:1px solid var(--rule)}
+  .hero .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:end;max-width:1200px;margin:0 auto}
+  .hero .kicker{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.2em;color:var(--accent);font-size:13px;text-transform:uppercase;margin-bottom:22px}
+  .hero h1{font-size:60px;line-height:1.18;font-weight:500;margin-bottom:28px;letter-spacing:.01em}
+  .hero h1 em{font-style:italic;color:var(--accent);font-family:"Cormorant Garamond",serif}
+  .hero .lead{font-size:18px;color:var(--ink-soft);max-width:42ch;margin-bottom:36px}
+  .hero .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-size:12.5px;letter-spacing:.14em;color:var(--ink-soft);text-transform:uppercase;border-top:1px solid var(--rule);padding-top:22px;max-width:520px}
+  .hero .meta span{display:block;color:var(--ink);font-family:"Cormorant Garamond",serif;font-size:24px;font-style:italic;letter-spacing:0;text-transform:none;margin-bottom:4px}
+  .hero-img{aspect-ratio:4/5;background:linear-gradient(135deg,#3a3530 0%,#1c1a17 100%);position:relative;overflow:hidden;border:1px solid var(--rule)}
+  .hero-img::before{content:"";position:absolute;inset:0;background-image:url('https://drive.google.com/thumbnail?id=1VcFP33HnATjKWKukPd9r0NysB7dCBreN&sz=w1600');background-size:cover;background-position:center;opacity:.95}
+  .hero-img .badge{position:absolute;left:24px;bottom:24px;background:var(--paper);color:var(--ink);padding:14px 22px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:15px;letter-spacing:.1em;border:1px solid var(--rule)}
+  /* PHOTO STRIP */
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border-bottom:1px solid var(--rule)}
+  .strip div{aspect-ratio:1/1;background:var(--paper-2) center/cover}
+  .strip div:nth-child(1){background-image:url('https://drive.google.com/thumbnail?id=1vf0tJt8bFYleGE-nJmXzotG0VbQQDy0A&sz=w800')}
+  .strip div:nth-child(2){background-image:url('https://drive.google.com/thumbnail?id=1VcFP33HnATjKWKukPd9r0NysB7dCBreN&sz=w800')}
+  .strip div:nth-child(3){background-image:url('https://drive.google.com/thumbnail?id=17qyw-kgGoenbVyYOJ3poWdnrn9vjsVyy&sz=w800')}
+  .strip div:nth-child(4){background-image:url('https://drive.google.com/thumbnail?id=15NkiZ251YSceKGjALLlCXo1OiOClIwD3&sz=w800')}
+  /* SECTION */
+  section{padding:96px 40px;border-bottom:1px solid var(--rule)}
+  .section-head{display:grid;grid-template-columns:140px 1fr;gap:48px;margin-bottom:64px;align-items:start;max-width:1200px;margin-left:auto;margin-right:auto}
+  .section-head .num{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:44px;color:var(--accent);border-top:1.5px solid var(--accent);padding-top:10px;width:90px}
+  .section-head h2{font-size:36px;line-height:1.3;max-width:24ch;font-weight:500}
+  .section-head h2 + p{margin-top:20px;color:var(--ink-soft);max-width:60ch;font-size:16.5px}
+  /* STORY */
+  .story{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .story p{color:var(--ink-soft);margin-bottom:18px;font-size:17px}
+  .story p em{font-style:italic;color:var(--accent)}
+  .story .quote{border-left:2px solid var(--accent);padding:8px 0 8px 20px;font-style:italic;font-family:"Noto Serif TC",serif;color:var(--ink);font-size:18px;line-height:1.7;margin-top:24px}
+  .story .img{aspect-ratio:3/4;background:url('https://drive.google.com/thumbnail?id=1vf0tJt8bFYleGE-nJmXzotG0VbQQDy0A&sz=w1200') center/cover;border:1px solid var(--rule)}
+  /* PHOTO WALL */
+  .wall{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:120px;gap:8px;max-width:1240px;margin:0 auto}
+  .wall .cell{background:var(--paper-2) center/cover}
+  .wall .a{grid-column:span 3;grid-row:span 2;background-image:url('https://drive.google.com/thumbnail?id=1T2bq-JevmMcSHE-g9zA31r6MhCoFCLqL&sz=w1600')}
+  .wall .b{grid-column:span 2;background-image:url('https://drive.google.com/thumbnail?id=17qyw-kgGoenbVyYOJ3poWdnrn9vjsVyy&sz=w800')}
+  .wall .c{grid-column:span 1;background-image:url('https://drive.google.com/thumbnail?id=1VcFP33HnATjKWKukPd9r0NysB7dCBreN&sz=w800');background-position:center 35%}
+  .wall .d{grid-column:span 2;grid-row:span 2;background-image:url('https://drive.google.com/thumbnail?id=15NkiZ251YSceKGjALLlCXo1OiOClIwD3&sz=w1200')}
+  .wall .e{grid-column:span 1;background-image:url('https://drive.google.com/thumbnail?id=1vf0tJt8bFYleGE-nJmXzotG0VbQQDy0A&sz=w800');background-position:center 30%}
+  .wall .f{grid-column:span 2;background-image:url('https://drive.google.com/thumbnail?id=1VcFP33HnATjKWKukPd9r0NysB7dCBreN&sz=w800')}
+  .wall .g{grid-column:span 2;background-image:url('https://drive.google.com/thumbnail?id=17qyw-kgGoenbVyYOJ3poWdnrn9vjsVyy&sz=w1200');background-position:center 65%}
+  .wall .h{grid-column:span 2;background-image:url('https://drive.google.com/thumbnail?id=1vf0tJt8bFYleGE-nJmXzotG0VbQQDy0A&sz=w800')}
+  /* ROOMS */
+  .rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;max-width:1200px;margin:0 auto}
+  .room{border:1px solid var(--rule);background:var(--paper)}
+  .room .img{aspect-ratio:4/3;background:var(--paper-2) center/cover}
+  .room:nth-child(1) .img{background-image:url('https://drive.google.com/thumbnail?id=15NkiZ251YSceKGjALLlCXo1OiOClIwD3&sz=w1000')}
+  .room:nth-child(2) .img{background-image:url('https://drive.google.com/thumbnail?id=17qyw-kgGoenbVyYOJ3poWdnrn9vjsVyy&sz=w1000')}
+  .room:nth-child(3) .img{background-image:url('https://drive.google.com/thumbnail?id=1VcFP33HnATjKWKukPd9r0NysB7dCBreN&sz=w1000')}
+  .room .body{padding:28px 28px 32px}
+  .room .label{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.16em;color:var(--accent);font-size:13px;text-transform:uppercase;margin-bottom:8px}
+  .room h3{font-size:22px;font-weight:500;margin-bottom:10px}
+  .room p{color:var(--ink-soft);font-size:15.5px;margin-bottom:14px}
+  .room .specs{display:flex;gap:18px;font-size:12.5px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;border-top:1px solid var(--rule);padding-top:14px}
+  /* AMENITIES */
+  .amen{display:grid;grid-template-columns:repeat(4,1fr);gap:48px 32px;max-width:1200px;margin:0 auto}
+  .amen h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;color:var(--accent);margin-bottom:14px;border-top:1.5px solid var(--accent);padding-top:14px}
+  .amen ul{list-style:none}
+  .amen ul li{padding:8px 0;border-bottom:1px solid var(--rule);color:var(--ink-soft);font-size:14.5px}
+  .amen ul li:last-child{border-bottom:0}
+  /* NEIGHBORHOOD */
+  .neigh{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:56px}
+  .neigh-text p{color:var(--ink-soft);margin-bottom:18px;font-size:16.5px}
+  .neigh-text ul{list-style:none;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+  .neigh-text ul li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px;display:flex;justify-content:space-between}
+  .neigh-text ul li em{font-style:italic;color:var(--accent);font-family:"Cormorant Garamond",serif}
+  .neigh-map{aspect-ratio:1/1;background:#2a2622;position:relative;overflow:hidden;border:1px solid var(--rule)}
+  .neigh-map iframe,.neigh-map .map-fallback{width:100%;height:100%;border:0;display:block;background:url('https://placehold.co/600x600/2a2622/d8c89a?text=Google+Map+%E7%B6%93%E7%B7%AF%E5%BA%A6%E5%BE%8C%E9%96%80%E6%A8%99%E8%A8%98') center/cover}
+  .neigh-map .note{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(28,26,23,.86);color:var(--paper);padding:14px 18px;font-size:12.5px;line-height:1.6;letter-spacing:.06em}
+  /* CTA */
+  .cta{background:var(--ink);color:var(--paper);padding:110px 40px;border-bottom:0}
+  .cta .section-head .num{color:#caa97a;border-color:#caa97a}
+  .cta .section-head h2{color:var(--paper)}
+  .cta .section-head h2 + p{color:#b9b0a0}
+  .form{max-width:680px;margin:0 auto}
+  .form .field{display:grid;grid-template-columns:1fr;margin-bottom:22px}
+  .form .row2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+  .form label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#caa97a;margin-bottom:8px}
+  .form input,.form select,.form textarea{background:transparent;border:0;border-bottom:1px solid #5a544a;color:var(--paper);font:inherit;padding:10px 0;font-size:15.5px;font-family:inherit}
+  .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:#caa97a}
+  .form select option{color:#000}
+  .form textarea{min-height:96px;resize:vertical}
+  .form button{margin-top:14px;background:transparent;color:var(--paper);border:1px solid var(--paper);padding:18px 48px;font:inherit;letter-spacing:.22em;text-transform:uppercase;font-size:12.5px;cursor:pointer;transition:.2s}
+  .form button:hover{background:var(--paper);color:var(--ink)}
+  .form .success{display:none;text-align:center;padding:36px;border:1px solid #caa97a;color:#caa97a;font-style:italic;font-size:18px;font-family:"Cormorant Garamond",serif;letter-spacing:.06em}
+  .form.sent .fields{display:none}
+  .form.sent .success{display:block}
+  /* FOOTER */
+  footer{padding:56px 40px 64px;background:var(--paper-2);font-size:13.5px;color:var(--ink-soft)}
+  footer .grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px}
+  footer h4{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:16px;color:var(--ink);margin-bottom:14px;letter-spacing:.04em}
+  footer ul{list-style:none}
+  footer ul li{padding:4px 0}
+  footer .legal{max-width:1200px;margin:48px auto 0;padding-top:24px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+  /* RESPONSIVE */
+  @media (max-width:900px){
+    html,body{font-size:15.5px}
+    .nav{padding:18px 22px;flex-wrap:wrap;gap:14px}
+    .nav ul{display:none}
+    .nav .brand{font-size:18px}
+    .nav .cta-mini{padding:8px 16px;font-size:11px}
+    .hero{padding:48px 22px 40px}
+    .hero .grid{grid-template-columns:1fr;gap:36px}
+    .hero h1{font-size:38px}
+    .hero .lead{font-size:16px}
+    .hero .meta{grid-template-columns:repeat(3,1fr);gap:14px;font-size:11px}
+    .hero .meta span{font-size:20px}
+    .strip{grid-template-columns:repeat(2,1fr)}
+    section{padding:64px 22px}
+    .section-head{grid-template-columns:1fr;gap:18px;margin-bottom:40px}
+    .section-head .num{font-size:34px;width:auto}
+    .section-head h2{font-size:26px}
+    .story{grid-template-columns:1fr;gap:28px}
+    .wall{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}
+    .wall .a,.wall .d{grid-column:span 2;grid-row:span 1}
+    .wall .b,.wall .f,.wall .g,.wall .h{grid-column:span 2}
+    .wall .c,.wall .e{grid-column:span 1}
+    .rooms{grid-template-columns:1fr;gap:22px}
+    .amen{grid-template-columns:1fr 1fr;gap:32px 24px}
+    .neigh{grid-template-columns:1fr;gap:36px}
+    .neigh-text ul{grid-template-columns:1fr}
+    .cta{padding:64px 22px}
+    .form .row2{grid-template-columns:1fr;gap:0}
+    footer .grid{grid-template-columns:1fr 1fr;gap:32px}
+    footer .legal{flex-direction:column;gap:10px;text-align:left}
+  }
+  @media (max-width:480px){
+    .hero h1{font-size:32px}
+    .amen{grid-template-columns:1fr}
+    footer .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="brand">TingStates<small>WOOWAA · 汀州路</small></div>
+  <ul>
+    <li><a href="#story">物件故事</a></li>
+    <li><a href="#wall">空間</a></li>
+    <li><a href="#rooms">房型</a></li>
+    <li><a href="#amen">設施</a></li>
+    <li><a href="#neigh">街區</a></li>
+  </ul>
+  <a href="#cta" class="cta-mini">立即詢問</a>
+</nav>
+
+<header class="hero">
+  <div class="grid">
+    <div>
+      <div class="kicker">Suite Residence · Tingzhou Rd., Taipei</div>
+      <h1>在公館的<em>河堤之南</em>，<br>一處為城市旅人保留的<em>長住公寓</em>。</h1>
+      <p class="lead">汀州路是公館商圈裡，最不像觀光區的一段——從寶藏巖往河堤走，會經過一棟保留鐵花窗的老房子，二樓以上，是 16 個各自獨立、共享一套生活步調的房間。</p>
+      <div class="meta">
+        <div><span>16</span>房型</div>
+        <div><span>2024</span>完工</div>
+        <div><span>1 min</span>河堤步行</div>
+      </div>
+    </div>
+    <div class="hero-img"><div class="badge">2024 · T1 By Woowaa</div></div>
+  </div>
+</header>
+
+<div class="strip">
+  <div></div><div></div><div></div><div></div>
+</div>
+
+<section id="story">
+  <div class="section-head">
+    <div class="num">01</div>
+    <div>
+      <h2>一棟舊房子，留下它原本的呼吸。</h2>
+      <p>屋瓦不是「清空重來」的團隊。我們選擇汀州路上這棟有歲月的房子，是因為它已經對這個城市說了夠多話——我們的工作，是讓它繼續說下去。</p>
+    </div>
+  </div>
+  <div class="story">
+    <div>
+      <p>原屋鐵花窗保留下來，與新做的白牆、籐編衣櫃和黃銅壁燈並置。新與舊不是覆蓋的關係，而是同一張底片上的<em>雙重曝光</em>。</p>
+      <p>16 個房間共享同一套美學語彙——Japandi 的黑、白、籐、光——但每一間都有自己的拱型 niche、自己的窗景、自己被誰住過的痕跡。</p>
+      <p>這不是飯店。這是一處讓你在公館住下來、把這條街變成<em>你的街</em>的所在。</p>
+      <div class="quote">「我們不把空間清空重來，而是讓城市經過時間與歲月堆疊的樣貌，繼續存在。」<br>— 屋瓦品牌核心理念</div>
+    </div>
+    <div class="img" aria-label="物件故事示意圖"></div>
+  </div>
+</section>
+
+<section id="wall" style="background:var(--paper-2)">
+  <div class="section-head">
+    <div class="num">02</div>
+    <div>
+      <h2>空間相片牆。</h2>
+      <p>2026 完工後的實拍——黃銅、籐編、保留的鐵花窗、安靜的角落。八個視角，同一棟房子的不同呼吸。</p>
+    </div>
+  </div>
+  <div class="wall">
+    <div class="cell a"></div>
+    <div class="cell b"></div>
+    <div class="cell c"></div>
+    <div class="cell d"></div>
+    <div class="cell e"></div>
+    <div class="cell f"></div>
+    <div class="cell g"></div>
+    <div class="cell h"></div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="section-head">
+    <div class="num">03</div>
+    <div>
+      <h2>三種房型，同一種生活節奏。</h2>
+      <p>所有房型共用同一套設施與美學語彙；差異在於坪數、窗景與床型。</p>
+    </div>
+  </div>
+  <div class="rooms">
+    <div class="room">
+      <div class="img"></div>
+      <div class="body">
+        <div class="label">Type · A</div>
+        <h3>Standard Single</h3>
+        <p>標準單人房，臨內巷、安靜，適合長期居住者與短期商務旅人。</p>
+        <div class="specs"><span>Type A</span><span>單床</span><span>獨立衛浴</span></div>
+      </div>
+    </div>
+    <div class="room">
+      <div class="img"></div>
+      <div class="body">
+        <div class="label">Type · B</div>
+        <h3>Twin Suite</h3>
+        <p>雙人套房，臨外街、採光充足，適合伴侶或短期訪問學人。</p>
+        <div class="specs"><span>Type B</span><span>雙床</span><span>獨立衛浴</span></div>
+      </div>
+    </div>
+    <div class="room">
+      <div class="img"></div>
+      <div class="body">
+        <div class="label">Type · C</div>
+        <h3>Corner Niche</h3>
+        <p>角間特色房，保留原屋鐵花窗、拱型 niche，是這棟房子的視覺定錨。</p>
+        <div class="specs"><span>Type C</span><span>雙床</span><span>角窗</span></div>
+      </div>
+    </div>
+  </div>
+  <p style="text-align:center;color:var(--ink-soft);font-size:13.5px;margin-top:36px;font-style:italic">完整 16 房逐一列表、坪數與最終定價，將於識別系統定案後同步上線；歡迎來信先預訂看房。</p>
+</section>
+
+<section id="amen" style="background:var(--paper-2)">
+  <div class="section-head">
+    <div class="num">04</div>
+    <div>
+      <h2>設施與服務。</h2>
+      <p>從每日清潔到共用廚房、洗衣間，這裡的設計是為了讓你不必每天思考瑣事。</p>
+    </div>
+  </div>
+  <div class="amen">
+    <div>
+      <h3>生活機能</h3>
+      <ul>
+        <li>每週兩次客房清潔</li>
+        <li>備品補給（沐浴／盥洗）</li>
+        <li>高速 Wi-Fi（全棟）</li>
+        <li>智能門鎖</li>
+        <li>24 小時管家熱線</li>
+      </ul>
+    </div>
+    <div>
+      <h3>共用空間</h3>
+      <ul>
+        <li>公共長桌與工作角落</li>
+        <li>中島共用廚房</li>
+        <li>洗衣間（投幣式）</li>
+        <li>圖書與選物區</li>
+      </ul>
+    </div>
+    <div>
+      <h3>房內配備</h3>
+      <ul>
+        <li>獨立衛浴與電熱毛巾架</li>
+        <li>黃銅壁燈與床頭夜燈</li>
+        <li>籐編衣櫃／隱藏式收納</li>
+        <li>遮光窗簾</li>
+        <li>USB-C 床邊插座</li>
+      </ul>
+    </div>
+    <div>
+      <h3>長住專屬</h3>
+      <ul>
+        <li>月租含每週清潔</li>
+        <li>免費郵件代收</li>
+        <li>專屬置物櫃</li>
+        <li>共用早餐區（待開放）</li>
+      </ul>
+    </div>
+  </div>
+  <p style="text-align:center;color:var(--ink-soft);font-size:13.5px;margin-top:48px;font-style:italic">部分服務項目待最終定案；以入住時實際公告為準。</p>
+</section>
+
+<section id="neigh">
+  <div class="section-head">
+    <div class="num">05</div>
+    <div>
+      <h2>汀州路 — 一條最不像公館的公館街。</h2>
+      <p>地址不公開。出入口採用 Google Map 經緯度標示後門，預訂確認後將提供完整指引。</p>
+    </div>
+  </div>
+  <div class="neigh">
+    <div class="neigh-text">
+      <p>從這裡出門，往左是寶藏巖國際藝術村與新店溪河堤，往右是公館商圈與台大椰林。住在這裡，你不會像住在飯店那樣需要每天「出去玩」——你的生活就在這條街上。</p>
+      <p>河堤適合清晨慢跑，巷弄裡有兩家深夜還亮著燈的咖啡館，台大書店街與寶藏巖的展覽是這個季節最值得去的地方。</p>
+      <ul>
+        <li>寶藏巖 <em>5 min</em></li>
+        <li>新店溪河堤 <em>7 min</em></li>
+        <li>台大椰林大道 <em>10 min</em></li>
+        <li>師大商圈 <em>15 min</em></li>
+        <li>古亭捷運站 <em>8 min</em></li>
+        <li>公館捷運站 <em>9 min</em></li>
+      </ul>
+    </div>
+    <div class="neigh-map">
+      <div class="map-fallback" role="img" aria-label="後門經緯度地圖"></div>
+      <div class="note">出於房客隱私與住宿安全考量，正門門牌與正面外觀不對外公開。確認入住後將提供完整 Google Map 經緯度指引與接駁建議。</div>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="cta">
+  <div class="section-head">
+    <div class="num">06</div>
+    <div>
+      <h2>立即詢問入住。</h2>
+      <p>填寫以下表單，我們會在 24 小時內以 Email 回覆房型開放期、定價與看房安排。</p>
+    </div>
+  </div>
+  <form class="form" onsubmit="event.preventDefault();this.classList.add('sent');">
+    <div class="fields">
+      <div class="row2">
+        <div class="field"><label>姓名 Name</label><input type="text" required></div>
+        <div class="field"><label>聯絡方式 Email / Phone</label><input type="text" required></div>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label>入住類型 Type</label>
+          <select required>
+            <option value="">— 請選擇 —</option>
+            <option>短住（3–14 晚）</option>
+            <option>月租（1–3 個月）</option>
+            <option>長住（3 個月以上）</option>
+            <option>網紅 / 媒體互惠合作</option>
+          </select>
+        </div>
+        <div class="field"><label>預期入住日 Check-in</label><input type="date"></div>
+      </div>
+      <div class="field"><label>備註 Notes</label><textarea placeholder="例如：偏好房型、入住人數、特別需求…"></textarea></div>
+      <button type="submit">送出詢問 — Inquire</button>
+    </div>
+    <div class="success">已收到您的詢問。我們會在 24 小時內 Email 回覆。<br><span style="font-size:13px;letter-spacing:.16em;color:#bcb5a6;text-transform:uppercase">— Thank you · Woowaa</span></div>
+  </form>
+</section>
+
+<footer>
+  <div class="grid">
+    <div>
+      <div class="brand" style="margin-bottom:14px">TingStates<small>WOOWAA · 汀州路</small></div>
+      <p>由屋瓦資產管理有限公司營運。一處公館河堤邊的設計型酒店式公寓，2024 年完工。</p>
+    </div>
+    <div>
+      <h4>探索</h4>
+      <ul><li><a href="#story">物件故事</a></li><li><a href="#wall">空間</a></li><li><a href="#rooms">房型</a></li><li><a href="#amen">設施</a></li></ul>
+    </div>
+    <div>
+      <h4>聯絡</h4>
+      <ul><li>Email — hello@woo-waa.com</li><li>LINE — @woowaa</li><li>地址 — 臺北市中正區汀州路（後門指引另發）</li></ul>
+    </div>
+    <div>
+      <h4>由屋瓦營運</h4>
+      <ul><li><a href="https://woo-waa.com">woo-waa.com</a></li><li>不動產轉租賃 × 空間活化</li></ul>
+    </div>
+  </div>
+  <div class="legal">
+    <span>© 2026 Woowaa Asset Management Co., Ltd.</span>
+    <span>統編 94186325 · 設計型酒店式公寓 · Suite Residence</span>
+  </div>
+</footer>
+
+</body>
+</html>
